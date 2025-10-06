@@ -1,0 +1,18 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  padding-top: 70px;
+}
+
+section {
+  padding-top: 60px;
+}
+
+#about,
+#services,
+#contact {
+  min-height: 100vh;
+}
